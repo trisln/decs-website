@@ -1,0 +1,37 @@
+{
+  "eyebrow_fr": "Équipe fondatrice",
+  "eyebrow_en": "Founding team",
+  "title_fr": "Construire la DECS ensemble.",
+  "title_en": "Building DECS together.",
+  "intro_fr": "L’association est en cours de structuration par ses deux fondateurs. La gouvernance et les équipes sectorielles seront définies au fur et à mesure du développement du projet.",
+  "intro_en": "The association is currently being structured by its two founders. Governance and sector teams will be defined as the project develops.",
+  "members": [
+    {
+      "name_fr": "Co-fondateur",
+      "name_en": "Co-founder",
+      "role_fr": "Nom et responsabilités à préciser.",
+      "role_en": "Name and responsibilities to be announced.",
+      "photo": "",
+      "initials": "01",
+      "linkedin": ""
+    },
+    {
+      "name_fr": "Co-fondateur",
+      "name_en": "Co-founder",
+      "role_fr": "Nom et responsabilités à préciser.",
+      "role_en": "Name and responsibilities to be announced.",
+      "photo": "",
+      "initials": "02",
+      "linkedin": ""
+    },
+    {
+      "name_fr": "Future équipe",
+      "name_en": "Future team",
+      "role_fr": "Recherche, événements, partenariats, communication et équipes sectorielles.",
+      "role_en": "Research, events, partnerships, communications and sector teams.",
+      "photo": "",
+      "initials": "+",
+      "linkedin": ""
+    }
+  ]
+}
