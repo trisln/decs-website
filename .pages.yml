@@ -1,0 +1,623 @@
+media:
+  input: uploads
+  output: /decs-website/uploads
+content:
+- name: home
+  label: Accueil
+  type: file
+  path: content/home.json
+  fields:
+  - name: eyebrow_fr
+    label: Sous-titre (FR)
+    type: string
+    required: true
+  - name: eyebrow_en
+    label: Sous-titre (EN)
+    type: string
+    required: true
+  - name: title_first_fr
+    label: Titre — première partie (FR)
+    type: string
+    required: true
+  - name: title_first_en
+    label: Titre — première partie (EN)
+    type: string
+    required: true
+  - name: title_second_fr
+    label: Titre — deuxième partie (FR)
+    type: string
+    required: true
+  - name: title_second_en
+    label: Titre — deuxième partie (EN)
+    type: string
+    required: true
+  - name: intro_fr
+    label: Introduction (FR)
+    type: text
+    required: true
+  - name: intro_en
+    label: Introduction (EN)
+    type: text
+    required: true
+- name: about
+  label: Mission
+  type: file
+  path: content/about.json
+  fields:
+  - name: eyebrow_fr
+    label: Sous-titre (FR)
+    type: string
+    required: true
+  - name: eyebrow_en
+    label: Sous-titre (EN)
+    type: string
+    required: true
+  - name: title_fr
+    label: Titre (FR)
+    type: string
+    required: true
+  - name: title_en
+    label: Titre (EN)
+    type: string
+    required: true
+  - name: intro_fr
+    label: Présentation (FR)
+    type: text
+    required: true
+  - name: intro_en
+    label: Présentation (EN)
+    type: text
+    required: true
+  - name: quote_fr
+    label: Citation (FR)
+    type: text
+    required: true
+  - name: quote_en
+    label: Citation (EN)
+    type: text
+    required: true
+  - name: detail_fr
+    label: Approche (FR)
+    type: text
+    required: true
+  - name: detail_en
+    label: Approche (EN)
+    type: text
+    required: true
+- name: sectors
+  label: Pôles sectoriels
+  type: file
+  path: content/sectors.json
+  fields:
+  - name: title_fr
+    label: Titre (FR)
+    type: string
+    required: true
+  - name: title_en
+    label: Titre (EN)
+    type: string
+    required: true
+  - name: intro_fr
+    label: Introduction (FR)
+    type: text
+    required: true
+  - name: intro_en
+    label: Introduction (EN)
+    type: text
+    required: true
+  - name: note_fr
+    label: Note (FR)
+    type: text
+    required: true
+  - name: note_en
+    label: Note (EN)
+    type: text
+    required: true
+  - name: sector_1_name_fr
+    label: Pôle 1 — Nom (FR)
+    type: string
+    required: true
+  - name: sector_1_name_en
+    label: Pôle 1 — Nom (EN)
+    type: string
+    required: true
+  - name: sector_1_description_fr
+    label: Pôle 1 — Description (FR)
+    type: text
+    required: true
+  - name: sector_1_description_en
+    label: Pôle 1 — Description (EN)
+    type: text
+    required: true
+  - name: sector_2_name_fr
+    label: Pôle 2 — Nom (FR)
+    type: string
+    required: true
+  - name: sector_2_name_en
+    label: Pôle 2 — Nom (EN)
+    type: string
+    required: true
+  - name: sector_2_description_fr
+    label: Pôle 2 — Description (FR)
+    type: text
+    required: true
+  - name: sector_2_description_en
+    label: Pôle 2 — Description (EN)
+    type: text
+    required: true
+  - name: sector_3_name_fr
+    label: Pôle 3 — Nom (FR)
+    type: string
+    required: true
+  - name: sector_3_name_en
+    label: Pôle 3 — Nom (EN)
+    type: string
+    required: true
+  - name: sector_3_description_fr
+    label: Pôle 3 — Description (FR)
+    type: text
+    required: true
+  - name: sector_3_description_en
+    label: Pôle 3 — Description (EN)
+    type: text
+    required: true
+  - name: sector_4_name_fr
+    label: Pôle 4 — Nom (FR)
+    type: string
+    required: true
+  - name: sector_4_name_en
+    label: Pôle 4 — Nom (EN)
+    type: string
+    required: true
+  - name: sector_4_description_fr
+    label: Pôle 4 — Description (FR)
+    type: text
+    required: true
+  - name: sector_4_description_en
+    label: Pôle 4 — Description (EN)
+    type: text
+    required: true
+- name: activities
+  label: Activités
+  type: file
+  path: content/activities.json
+  fields:
+  - name: title_fr
+    label: Titre (FR)
+    type: string
+    required: true
+  - name: title_en
+    label: Titre (EN)
+    type: string
+    required: true
+  - name: intro_fr
+    label: Introduction (FR)
+    type: text
+    required: true
+  - name: intro_en
+    label: Introduction (EN)
+    type: text
+    required: true
+  - name: note_fr
+    label: Note calendrier (FR)
+    type: text
+    required: true
+  - name: note_en
+    label: Note calendrier (EN)
+    type: text
+    required: true
+  - name: activity_1_name_fr
+    label: Activité 1 — Nom (FR)
+    type: string
+    required: true
+  - name: activity_1_name_en
+    label: Activité 1 — Nom (EN)
+    type: string
+    required: true
+  - name: activity_1_description_fr
+    label: Activité 1 — Description (FR)
+    type: text
+    required: true
+  - name: activity_1_description_en
+    label: Activité 1 — Description (EN)
+    type: text
+    required: true
+  - name: activity_2_name_fr
+    label: Activité 2 — Nom (FR)
+    type: string
+    required: true
+  - name: activity_2_name_en
+    label: Activité 2 — Nom (EN)
+    type: string
+    required: true
+  - name: activity_2_description_fr
+    label: Activité 2 — Description (FR)
+    type: text
+    required: true
+  - name: activity_2_description_en
+    label: Activité 2 — Description (EN)
+    type: text
+    required: true
+  - name: activity_3_name_fr
+    label: Activité 3 — Nom (FR)
+    type: string
+    required: true
+  - name: activity_3_name_en
+    label: Activité 3 — Nom (EN)
+    type: string
+    required: true
+  - name: activity_3_description_fr
+    label: Activité 3 — Description (FR)
+    type: text
+    required: true
+  - name: activity_3_description_en
+    label: Activité 3 — Description (EN)
+    type: text
+    required: true
+  - name: activity_4_name_fr
+    label: Activité 4 — Nom (FR)
+    type: string
+    required: true
+  - name: activity_4_name_en
+    label: Activité 4 — Nom (EN)
+    type: string
+    required: true
+  - name: activity_4_description_fr
+    label: Activité 4 — Description (FR)
+    type: text
+    required: true
+  - name: activity_4_description_en
+    label: Activité 4 — Description (EN)
+    type: text
+    required: true
+  - name: activity_5_name_fr
+    label: Activité 5 — Nom (FR)
+    type: string
+    required: true
+  - name: activity_5_name_en
+    label: Activité 5 — Nom (EN)
+    type: string
+    required: true
+  - name: activity_5_description_fr
+    label: Activité 5 — Description (FR)
+    type: text
+    required: true
+  - name: activity_5_description_en
+    label: Activité 5 — Description (EN)
+    type: text
+    required: true
+  - name: activity_6_name_fr
+    label: Activité 6 — Nom (FR)
+    type: string
+    required: true
+  - name: activity_6_name_en
+    label: Activité 6 — Nom (EN)
+    type: string
+    required: true
+  - name: activity_6_description_fr
+    label: Activité 6 — Description (FR)
+    type: text
+    required: true
+  - name: activity_6_description_en
+    label: Activité 6 — Description (EN)
+    type: text
+    required: true
+- name: research
+  label: Research & Trading Lab
+  type: file
+  path: content/research.json
+  fields:
+  - name: title_fr
+    label: Titre (FR)
+    type: string
+    required: true
+  - name: title_en
+    label: Titre (EN)
+    type: string
+    required: true
+  - name: intro_fr
+    label: Introduction (FR)
+    type: text
+    required: true
+  - name: intro_en
+    label: Introduction (EN)
+    type: text
+    required: true
+  - name: project_1_name_fr
+    label: Projet 1 — Nom (FR)
+    type: string
+    required: true
+  - name: project_1_name_en
+    label: Projet 1 — Nom (EN)
+    type: string
+    required: true
+  - name: project_1_description_fr
+    label: Projet 1 — Description (FR)
+    type: text
+    required: true
+  - name: project_1_description_en
+    label: Projet 1 — Description (EN)
+    type: text
+    required: true
+  - name: project_1_tag_fr
+    label: Projet 1 — Catégorie (FR)
+    type: string
+    required: true
+  - name: project_1_tag_en
+    label: Projet 1 — Catégorie (EN)
+    type: string
+    required: true
+  - name: project_2_name_fr
+    label: Projet 2 — Nom (FR)
+    type: string
+    required: true
+  - name: project_2_name_en
+    label: Projet 2 — Nom (EN)
+    type: string
+    required: true
+  - name: project_2_description_fr
+    label: Projet 2 — Description (FR)
+    type: text
+    required: true
+  - name: project_2_description_en
+    label: Projet 2 — Description (EN)
+    type: text
+    required: true
+  - name: project_2_tag_fr
+    label: Projet 2 — Catégorie (FR)
+    type: string
+    required: true
+  - name: project_2_tag_en
+    label: Projet 2 — Catégorie (EN)
+    type: string
+    required: true
+  - name: project_3_name_fr
+    label: Projet 3 — Nom (FR)
+    type: string
+    required: true
+  - name: project_3_name_en
+    label: Projet 3 — Nom (EN)
+    type: string
+    required: true
+  - name: project_3_description_fr
+    label: Projet 3 — Description (FR)
+    type: text
+    required: true
+  - name: project_3_description_en
+    label: Projet 3 — Description (EN)
+    type: text
+    required: true
+  - name: project_3_tag_fr
+    label: Projet 3 — Catégorie (FR)
+    type: string
+    required: true
+  - name: project_3_tag_en
+    label: Projet 3 — Catégorie (EN)
+    type: string
+    required: true
+- name: team
+  label: Équipe
+  type: file
+  path: content/team.json
+  fields:
+  - name: eyebrow_fr
+    label: Sous-titre (FR)
+    type: string
+    required: true
+  - name: eyebrow_en
+    label: Sous-titre (EN)
+    type: string
+    required: true
+  - name: title_fr
+    label: Titre (FR)
+    type: string
+    required: true
+  - name: title_en
+    label: Titre (EN)
+    type: string
+    required: true
+  - name: intro_fr
+    label: Introduction (FR)
+    type: text
+    required: true
+  - name: intro_en
+    label: Introduction (EN)
+    type: text
+    required: true
+  - name: members
+    label: Membres
+    type: object
+    list: true
+    fields:
+    - name: name_fr
+      label: Nom (FR)
+      type: string
+      required: true
+    - name: name_en
+      label: Nom (EN)
+      type: string
+      required: true
+    - name: role_fr
+      label: Fonction / description (FR)
+      type: text
+      required: true
+    - name: role_en
+      label: Fonction / description (EN)
+      type: text
+      required: true
+    - name: initials
+      label: Initiales (facultatif)
+      type: string
+    - name: photo
+      label: Photo
+      type: image
+    - name: linkedin
+      label: Lien LinkedIn
+      type: string
+- name: join
+  label: Recrutement & contact
+  type: file
+  path: content/join.json
+  fields:
+  - name: title_fr
+    label: Titre (FR)
+    type: string
+    required: true
+  - name: title_en
+    label: Titre (EN)
+    type: string
+    required: true
+  - name: intro_fr
+    label: Introduction (FR)
+    type: text
+    required: true
+  - name: intro_en
+    label: Introduction (EN)
+    type: text
+    required: true
+  - name: box_title_fr
+    label: Titre contact (FR)
+    type: string
+    required: true
+  - name: box_title_en
+    label: Titre contact (EN)
+    type: string
+    required: true
+  - name: box_text_fr
+    label: Texte contact (FR)
+    type: text
+    required: true
+  - name: box_text_en
+    label: Texte contact (EN)
+    type: text
+    required: true
+  - name: status_fr
+    label: Statut (FR)
+    type: string
+    required: true
+  - name: status_en
+    label: Statut (EN)
+    type: string
+    required: true
+  - name: footer_fr
+    label: Mention institutionnelle (FR)
+    type: text
+    required: true
+  - name: footer_en
+    label: Mention institutionnelle (EN)
+    type: text
+    required: true
+  - name: email
+    label: Adresse email publique
+    type: string
+  - name: application_url
+    label: Lien du formulaire externe
+    type: string
+  - name: linkedin
+    label: Lien LinkedIn de la DECS
+    type: string
+- name: events
+  label: Événements
+  type: file
+  path: content/events.json
+  fields:
+  - name: items
+    label: Événements
+    type: object
+    list: true
+    fields:
+    - name: title_fr
+      label: Titre / nom (FR)
+      type: string
+      required: true
+    - name: title_en
+      label: Titre / nom (EN)
+      type: string
+      required: true
+    - name: description_fr
+      label: Description (FR)
+      type: text
+      required: true
+    - name: description_en
+      label: Description (EN)
+      type: text
+      required: true
+    - name: date
+      label: Date (AAAA-MM-JJ)
+      type: string
+    - name: location
+      label: Lieu
+      type: string
+    - name: link
+      label: Lien inscription
+      type: string
+- name: publications
+  label: Publications
+  type: file
+  path: content/publications.json
+  fields:
+  - name: items
+    label: Publications
+    type: object
+    list: true
+    fields:
+    - name: title_fr
+      label: Titre / nom (FR)
+      type: string
+      required: true
+    - name: title_en
+      label: Titre / nom (EN)
+      type: string
+      required: true
+    - name: description_fr
+      label: Description (FR)
+      type: text
+      required: true
+    - name: description_en
+      label: Description (EN)
+      type: text
+      required: true
+    - name: date
+      label: Date (AAAA-MM-JJ)
+      type: string
+    - name: author
+      label: Auteur(s)
+      type: string
+    - name: pdf
+      label: Rapport PDF
+      type: file
+    - name: link
+      label: Lien externe
+      type: string
+- name: partners
+  label: Partenaires
+  type: file
+  path: content/partners.json
+  fields:
+  - name: items
+    label: Partenaires
+    type: object
+    list: true
+    fields:
+    - name: title_fr
+      label: Titre / nom (FR)
+      type: string
+      required: true
+    - name: title_en
+      label: Titre / nom (EN)
+      type: string
+      required: true
+    - name: description_fr
+      label: Description (FR)
+      type: text
+      required: true
+    - name: description_en
+      label: Description (EN)
+      type: text
+      required: true
+    - name: logo
+      label: Logo
+      type: image
+    - name: link
+      label: Site web
+      type: string
