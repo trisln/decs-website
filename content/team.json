@@ -7,30 +7,30 @@
   "intro_en": "The association is currently being structured by its two founders. Governance and sector teams will be defined as the project develops.",
   "members": [
     {
-      "name_fr": "Co-fondateur",
-      "name_en": "Co-founder",
-      "role_fr": "Nom et responsabilités à préciser.",
-      "role_en": "Name and responsibilities to be announced.",
+      "name_fr": "Tristan LE NEST",
+      "name_en": "Tristan LE NEST",
+      "role_fr": "Co-fondateur",
+      "role_en": "Co-founder",
+      "initials": "",
       "photo": "",
-      "initials": "01",
-      "linkedin": ""
+      "linkedin": "https://www.linkedin.com/in/tristan-le-nest/"
     },
     {
-      "name_fr": "Co-fondateur",
-      "name_en": "Co-founder",
-      "role_fr": "Nom et responsabilités à préciser.",
-      "role_en": "Name and responsibilities to be announced.",
-      "photo": "",
+      "name_fr": "Raphaël Canas da Silva",
+      "name_en": "Raphaël Canas da Silva",
+      "role_fr": "Co-fondateur",
+      "role_en": "Co-founder",
       "initials": "02",
-      "linkedin": ""
+      "photo": "",
+      "linkedin": "https://www.linkedin.com/in/rapha%C3%ABl-canas-b38101265/"
     },
     {
       "name_fr": "Future équipe",
       "name_en": "Future team",
       "role_fr": "Recherche, événements, partenariats, communication et équipes sectorielles.",
       "role_en": "Research, events, partnerships, communications and sector teams.",
-      "photo": "",
       "initials": "+",
+      "photo": "",
       "linkedin": ""
     }
   ]
