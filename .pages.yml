@@ -1,3 +1,7 @@
+settings:
+  cache: true
+  content:
+    merge: true
 media:
   input: uploads
   output: /decs-website/uploads
